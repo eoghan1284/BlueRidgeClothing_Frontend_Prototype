@@ -1,0 +1,83 @@
+[
+  {
+    "id": "brc-tee-rodeo-division",
+    "slug": "rodeo-division-tee",
+    "name": "Rodeo Division Tee",
+    "category": "tees",
+    "collection": "Rodeo Division",
+    "price": 34,
+    "color": "Bone / Faded Black"
+  },
+  {
+    "id": "brc-hoodie-desert-line",
+    "slug": "desert-line-hoodie",
+    "name": "Desert Line Hoodie",
+    "category": "hoodies",
+    "collection": "Dust Run",
+    "price": 68,
+    "color": "Charcoal / Burnt Orange"
+  },
+  {
+    "id": "brc-tee-pit-stop",
+    "slug": "pit-stop-racing-tee",
+    "name": "Pit Stop Racing Tee",
+    "category": "tees",
+    "collection": "Race Crew",
+    "price": 36,
+    "color": "Washed Navy"
+  },
+  {
+    "id": "brc-cap-workwear",
+    "slug": "blue-ridge-workwear-cap",
+    "name": "Blue Ridge Workwear Cap",
+    "category": "caps",
+    "collection": "Shop Uniform",
+    "price": 28,
+    "color": "Weathered Denim"
+  },
+  {
+    "id": "brc-cargo-dust-trail",
+    "slug": "dust-trail-cargo-pant",
+    "name": "Dust Trail Cargo Pant",
+    "category": "cargos",
+    "collection": "Trail Utility",
+    "price": 82,
+    "color": "Sand Canvas"
+  },
+  {
+    "id": "brc-tee-dead-or-alive",
+    "slug": "dead-or-alive-tee",
+    "name": "Dead Or Alive Tee",
+    "category": "tees",
+    "collection": "Wanted Series",
+    "price": 38,
+    "color": "Smoke Gray"
+  },
+  {
+    "id": "brc-hoodie-garage",
+    "slug": "garage-crew-hoodie",
+    "name": "Garage Crew Hoodie",
+    "category": "hoodies",
+    "collection": "Race Crew",
+    "price": 72,
+    "color": "Oil Black"
+  },
+  {
+    "id": "brc-cap-rodeo-rope",
+    "slug": "rodeo-rope-cap",
+    "name": "Rodeo Rope Cap",
+    "category": "caps",
+    "collection": "Rodeo Division",
+    "price": 30,
+    "color": "Dusty Red"
+  },
+  {
+    "id": "brc-cargo-asphalt",
+    "slug": "asphalt-canvas-cargo",
+    "name": "Asphalt Canvas Cargo",
+    "category": "cargos",
+    "collection": "Shop Uniform",
+    "price": 86,
+    "color": "Faded Black"
+  }
+]

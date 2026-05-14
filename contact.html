@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Blue Ridge Clothing.">
+  <title>Contact | Blue Ridge Clothing</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <header data-header></header>
+
+  <main>
+    <section class="page-hero contact-hero">
+      <p class="eyebrow">Talk to the crew</p>
+      <h1>Collaborators, stockists, shoots, and drop questions.</h1>
+      <p>This form is frontend-only for now, but the layout is ready for a future form service or ecommerce platform integration.</p>
+    </section>
+
+    <section class="contact-grid section-pad">
+      <form class="contact-form" data-demo-form="Message captured for the prototype">
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+        <label for="topic">Topic</label>
+        <select id="topic">
+          <option>General question</option>
+          <option>Collaboration</option>
+          <option>Wholesale</option>
+          <option>Campaign shoot</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" required></textarea>
+        <button class="button button-primary" type="submit">Send demo message</button>
+      </form>
+
+      <aside class="contact-panel">
+        <p class="eyebrow">Social placeholders</p>
+        <h2>Find the drop when the channels go live.</h2>
+        <a href="#" aria-label="Instagram placeholder">Instagram / @blueridgeclothing</a>
+        <a href="#" aria-label="TikTok placeholder">TikTok / @blueridgeclothing</a>
+        <form class="newsletter-form stacked" data-demo-form="Newsletter signup saved">
+          <label for="contact-email">Newsletter</label>
+          <input id="contact-email" type="email" placeholder="email@example.com" required>
+          <button class="button button-secondary" type="submit">Join list</button>
+        </form>
+      </aside>
+    </section>
+  </main>
+
+  <div data-footer></div>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
